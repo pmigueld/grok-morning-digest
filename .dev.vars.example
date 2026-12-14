@@ -1,0 +1,3 @@
+# Copy to .dev.vars. Never commit .dev.vars. Never set DEV_BYPASS_AUTH in production.
+INGEST_TOKEN=dev-ingest-token
+DEV_BYPASS_AUTH=1

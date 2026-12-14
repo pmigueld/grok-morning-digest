@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T08:00:00+08:00",
+  "note": "Monday set: one browser sandbox, one editor, one remote desktop.",
+  "items": [
+    {
+      "title": "Try Omarchy in the browser",
+      "url": "https://x.com/yuanhao/status/2132068181028262042",
+      "author": "yuanhao",
+      "summary": "Yuanhao shared a free Omarchy sandbox you can try in the browser. It is a way to look around the setup before changing a machine.",
+      "why_it_matters": "You run Omarchy on a GPD Win Max, and a browser sandbox lets you try it without touching that machine.",
+      "topic": "linux-hardware"
+    },
+    {
+      "title": "VSRustium reaches a stable release",
+      "url": "https://x.com/e_opore/status/2132010295769936180",
+      "author": "e_opore",
+      "summary": "e_opore posted VSRustium's first stable release. It is a Rust rebuild of VS Code that keeps the existing extension host.",
+      "why_it_matters": "You do AI-assisted TypeScript work in VS Code, and this keeps that extension host on a Rust core.",
+      "topic": "typescript-fullstack"
+    },
+    {
+      "title": "A half-megabyte remote desktop over Tailscale",
+      "url": "https://x.com/Catnologix/status/2132152903607386161",
+      "author": "Catnologix",
+      "summary": "Catnologix shared a half-megabyte open-source remote desktop for Mac, Windows, and Arch with Hyprland, tunneled over Tailscale. The post is written in Arabic.",
+      "why_it_matters": "You split time between a Mac Mini M4 and an Omarchy handheld, and this is a tiny Tailscale remote desktop for both.",
+      "topic": "linux-hardware",
+      "caveats": ["non-english"],
+      "caveat_note": "The post is in Arabic."
+    }
+  ]
+}
