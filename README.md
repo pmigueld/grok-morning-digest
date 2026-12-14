@@ -27,7 +27,7 @@ curl -sS -D - -o /tmp/digest.json \
 
 Then open http://127.0.0.1:8787.
 
-Today, Archive, and Saved are plain HTML. Topic filters are links. Mark read, save, appearance, e-ink, and images are forms. No client JavaScript.
+Today, Archive, and Saved are server-rendered HTML with inlined CSS (1 request per load, zero runtime dependencies). Topic filters are links and mark read, save, appearance, e-ink, and images are standard HTML forms that work with JavaScript disabled, enhanced with a tiny inline script for instant zero-reload toggles, hover prefetch, and `j`/`k`/`r`/`s`/`o` keyboard shortcuts.
 
 Dates render in Asia/Manila. E-ink mode is a cookie: black on white, no motion, no thumbnails unless you choose Show images. Dark mode follows the system, and Light / Dark / System override it.
 

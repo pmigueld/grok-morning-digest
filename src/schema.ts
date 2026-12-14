@@ -1,14 +1,12 @@
 import { z } from "zod";
-
-const TOPICS = [
-  "ai-coding-agents",
-  "typescript-fullstack",
-  "linux-hardware",
-  "hoyoverse-anime",
-  "other",
-] as const;
-
-const CAVEATS = ["unconfirmed", "tiny-post", "non-english"] as const;
+import {
+  CAVEATS,
+  CAVEAT_LABELS,
+  TOPICS,
+  TOPICS_IN_ORDER,
+  TOPIC_LABELS,
+  isTopic,
+} from "./constants";
 
 const STATUS_URL =
   /^https:\/\/(www\.)?(x\.com|twitter\.com)\/[A-Za-z0-9_]{1,15}\/status\/[0-9]{1,25}\/?(\?[A-Za-z0-9._~%=&-]*)?$/;
@@ -139,22 +137,4 @@ export type ItemInput = z.infer<typeof itemSchema>;
 export type Topic = z.infer<typeof topicSchema>;
 export type Caveat = z.infer<typeof caveatSchema>;
 
-export const TOPICS_IN_ORDER: readonly Topic[] = TOPICS;
-
-export const TOPIC_LABELS: Record<Topic, string> = {
-  "ai-coding-agents": "AI coding agents",
-  "typescript-fullstack": "TypeScript fullstack",
-  "linux-hardware": "Linux & hardware",
-  "hoyoverse-anime": "Hoyoverse & anime",
-  other: "Other",
-};
-
-export const CAVEAT_LABELS: Record<Caveat, string> = {
-  unconfirmed: "Unconfirmed",
-  "tiny-post": "Tiny post",
-  "non-english": "Non-English",
-};
-
-export function isTopic(value: string): value is Topic {
-  return (TOPICS as readonly string[]).includes(value);
-}
+export { TOPICS_IN_ORDER, TOPIC_LABELS, CAVEAT_LABELS, isTopic };

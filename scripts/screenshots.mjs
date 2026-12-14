@@ -21,7 +21,7 @@ async function shot(page, name, width) {
   console.log(`${out}/${name}.png`);
 }
 
-const browser = await chromium.launch();
+const browser = await chromium.launch().catch(() => chromium.launch({ channel: "chrome" }));
 await mkdir(out, { recursive: true });
 
 async function fresh(width) {
